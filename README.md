@@ -55,3 +55,5 @@ npm run validate:prod-env
 ```powershell
 npm run smoke:deploy -- https://promptshield.example.com
 ```
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
